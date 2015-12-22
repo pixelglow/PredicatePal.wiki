@@ -173,7 +173,7 @@
 
     <tr>
       <th rowspan="8">Unary Sequence to Number</th>
-      <td><code>age.reduce(0, combine:+)</code></td>
+      <td><code>age.reduce(0,</code><br/><code>combine:+)</code></td>
       <td colspan="2"><code>sum(age)</code></td>
     </tr>
     <tr>
