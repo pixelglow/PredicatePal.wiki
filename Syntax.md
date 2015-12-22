@@ -101,65 +101,65 @@
 
     <tr>
       <th>Intersect</th>
-      <td>age.intersect(beauty)</td>
-      <td>age INTERSECT beauty</td>
-      <td>age &amp; beauty</td>
+      <td><code>age.intersect(beauty)</code></td>
+      <td><code>age INTERSECT beauty</code></td>
+      <td><code>age &amp; beauty</code></td>
     </tr>
 
     <tr>
       <th>Nullary Date</th>
-      <td>NSDate()</td>
-      <td colspan="2">now()</td>
+      <td><code>NSDate()</code></td>
+      <td colspan="2"><code>now()</code></td>
     </tr>
 
     <tr>
       <th>Nullary Integer</th>
       <td>N.A.</td>
-      <td colspan="2">random()</td>
+      <td colspan="2"><code>random()</code></td>
     </tr>
 
     <tr>
       <th>Subquery</th>
-      <td>age.filter{ $0 &gt; 42 }</td>
-      <td>SUBQUERY(age, $x, $x &gt; 42)</td>
-      <td>subquery(age, iterator: x, predicate: x &gt; 42)</td>
+      <td><code>age.filter{ $0 &gt; 42 }</code></td>
+      <td><code>SUBQUERY(age, $x, $x &gt; 42)</code></td>
+      <td><code>subquery(age, iterator: x, predicate: x &gt; 42)</code></td>
     </tr>
 
     <tr>
       <th rowspan="2">Unary Integer</th>
       <td>N.A.</td>
-      <td colspan="2">randomn(age)</td>
+      <td colspan="2"><code>randomn(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">~age</td>
+      <td colspan="3"><code>~age</code></td>
     </tr>
 
     <tr>
       <th rowspan="8">Unary Number</th>
-      <td colspan="3">sqrt(age)</td>
+      <td colspan="3"><code>sqrt(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">log(age)</td>
+      <td colspan="3"><code>log(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">ln(age)</td>
+      <td colspan="3"><code>ln(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">exp(age)</td>
+      <td colspan="3"><code>exp(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">floor(age)</td>
+      <td colspan="3"><code>floor(age)</code></td>
     </tr>
     <tr>
-      <td>ceil(age)</td>
-      <td>ceiling(age)</td>
-      <td>ceil(age)</td>
+      <td><code>ceil(age)</code></td>
+      <td><code>ceiling(age)</code></td>
+      <td><code>ceil(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">abs(age)</td>
+      <td colspan="3"><code>abs(age)</code></td>
     </tr>
     <tr>
-      <td colspan="3">trunc(age)</td>
+      <td colspan="3"><code>trunc(age)</code></td>
     </tr>
 
     <tr>
