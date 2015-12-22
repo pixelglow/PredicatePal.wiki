@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td colspan="2">N.A.</td>
-    <td><code>Block&lt;T&gt; {</code><br/><code>$0 == this &amp;&amp;</code><br/><code>$1 == bindings }</code></td>
+    <td><code>Block&lt;T&gt; {</code><br/><code>$0 == this &amp;&amp;</code><br/><code>$1 == bindings</code><br/><code>}</code></td>
   </tr>
   <tr>
     <td><code>true</code><br/><code>false</code></td>
@@ -94,16 +94,16 @@
 
     <tr>
       <th>Difference</th>
-      <td>age.subtract(beauty)</td>
-      <td>age MINUS beauty</td>
-      <td>age - beauty</td>
+      <td><code>age.subtract(beauty)</code></td>
+      <td><code>age MINUS beauty</code></td>
+      <td><code>age - beauty</code></td>
     </tr>
 
     <tr>
       <th>Intersect</th>
       <td>age.intersect(beauty)</td>
       <td>age INTERSECT beauty</td>
-      <td>age & beauty</td>
+      <td>age &amp; beauty</td>
     </tr>
 
     <tr>
