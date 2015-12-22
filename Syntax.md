@@ -71,7 +71,7 @@
   </tr>
 
   <tr>
-    <th rowspan="6">Binary Number</th>
+    <th rowspan="6" style="font-size:50%">Binary Number</th>
     <td colspan="3"><code>age + 42</code></td>
     <tr>
       <td colspan="3"><code>age - 42</code></td>
