@@ -27,8 +27,12 @@
     <td><code>Boolean(false)</code></td>
   </tr>
   <tr>
-    <td colspan="2"><code>42</code><br/><code>&quot;hello&quot;</code></td>
-    <td><code>Const(42)</code><br/><code>Const("hello")</code></td>
+    <td colspan="2"><code>42</code></td>
+    <td><code>Const(42)</code></td>
+  </tr>
+  <tr>
+    <td colspan="2"><code>&quot;hello&quot;</code></td>
+    <td><code>Const("hello")</code></td>
   </tr>
   <tr>
     <td><code>self.age</code></td>
