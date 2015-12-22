@@ -7,19 +7,24 @@
   </tr>
 
   <tr>
-    <th rowspan="7">Terms</th>
+    <th rowspan="9">Terms</th>
     <td>N.A.</td>
     <td><code>ANYKEY</code></td>
     <td><code>AnyKey&lt;T&gt;</code></td>
   </tr>
   <tr>
     <td colspan="2">N.A.</td>
-    <td><code>Block&lt;T&gt; {</code><br/><code>$0 == this &amp;&amp;</code><br/><code>$1 == bindings</code><br/><code>}</code></td>
+    <td><code>Block&lt;T&gt; { }</code></td>
   </tr>
   <tr>
-    <td><code>true</code><br/><code>false</code></td>
-    <td><code>TRUEPREDICATE</code><br/><code>FALSEPREDICATE</code></td>
-    <td><code>Boolean(true)</code><br/><code>Boolean(false)</code></td>
+    <td><code>true</code></td>
+    <td><code>TRUEPREDICATE</code></td>
+    <td><code>Boolean(true)</code></td>
+  </tr>
+  <tr>
+    <td><code>false</code></td>
+    <td><code>FALSEPREDICATE</code></td>
+    <td><code>Boolean(false)</code></td>
   </tr>
   <tr>
     <td colspan="2"><code>42</code><br/><code>&quot;hello&quot;</code></td>
@@ -71,7 +76,7 @@
   </tr>
 
   <tr>
-    <th rowspan="6" style="font-size:50%">Binary Number</th>
+    <th rowspan="6">Binary Number</th>
     <td colspan="3"><code>age + 42</code></td>
     <tr>
       <td colspan="3"><code>age - 42</code></td>
