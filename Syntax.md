@@ -76,7 +76,7 @@
     <th>Binary Location to Number</th>
     <td><code>age.distanceFromLocation</code><br/><code>(beauty)</code></td>
     <td><code>distanceToLocation:</code><br/><code>fromLocation:</code><br/><code>(age, beauty)</code></td>
-    <td><code>age - beauty</code></td>
+    <td><code>distance(age, beauty)</code></td>
   </tr>
 
   <tr>
@@ -130,8 +130,8 @@
     <tr>
       <th>Subquery</th>
       <td><code>age.filter{ $0 &gt; 42 }</code></td>
-      <td><code>SUBQUERY(age, $x, $x &gt; 42)</code></td>
-      <td><code>subquery(age, iterator: x, predicate: x &gt; 42)</code></td>
+      <td><code>SUBQUERY(age,</code><br/><code>$x,</code><br/><code>$x &gt; 42)</code></td>
+      <td><code>subquery(age,</code><br/><code>iterator: x,</code><br/><code>predicate: x &gt; 42)</code></td>
     </tr>
 
     <tr>
@@ -173,112 +173,112 @@
 
     <tr>
       <th rowspan="8">Unary Sequence to Number</th>
-      <td>age.reduce(0, combine:+)</td>
-      <td colspan="2">sum(age)</td>
+      <td><code>age.reduce(0, combine:+)</code></td>
+      <td colspan="2"><code>sum(age)</code></td>
     </tr>
     <tr>
-      <td>age.count</td>
-      <td colspan="2">count(age)</td>
+      <td><code>age.count</code></td>
+      <td colspan="2"><code>count(age)</code></td>
     </tr>
     <tr>
-      <td>age.minElement()</td>
-      <td colspan="2">min(age)</td>
+      <td><code>age.minElement()</code></td>
+      <td colspan="2">min(age)</code></td>
     </tr>
     <tr>
-      <td>age.maxElement()</td>
-      <td colspan="2">max(age)</td>
+      <td><code>age.maxElement()</code></td>
+      <td colspan="2"><code>max(age)</code></td>
     </tr>
     <tr>
       <td>N.A.</td>
-      <td colspan="2">average(age)</td>
+      <td colspan="2"><code>average(age)</code></td>
     </tr>   
     <tr>
       <td>N.A.</td>
-      <td colspan="2">median(age)</td>
+      <td colspan="2"><code>median(age)</code></td>
     </tr>
     <tr>
       <td>N.A.</td>
-      <td colspan="2">mode(age)</td>
+      <td colspan="2"><code>mode(age)</code></td>
     </tr>
     <tr>
       <td>N.A.</td>
-      <td colspan="2">stddev(age)</td>
+      <td colspan="2"><code>stddev(age)</code></td>
     </tr>
 
     <tr>
       <th rowspan="2">Unary String</th>
-      <td>age.lowercaseString</td>
-      <td colspan="2">lowercase(age)</td>
+      <td><code>age.lowercaseString</code></td>
+      <td colspan="2">lowercase(age)</code></td>
     </tr>
     <tr>
-      <td>age.uppercaseString</td>
-      <td colspan="2">uppercase(age)</td>
+      <td><code>age.uppercaseString</code></td>
+      <td colspan="2"><code>uppercase(age)</code></td>
     </tr>
 
     <tr>
       <th>Unary String to Integer</th>
-      <td>age.length</td>
-      <td colspan="2">length(age)</td>
+      <td><code>age.length</code></td>
+      <td colspan="2"><code>length(age)</code></td>
     </tr>
 
     <tr>
       <th>Union</th>
-      <td>age.union(beauty)</td>
-      <td>age UNION beauty</td>
-      <td>age | beauty</td>
+      <td><code>age.union(beauty)</code></td>
+      <td><code>age UNION beauty</code></td>
+      <td><code>age | beauty</code></td>
     </tr>
 
     <tr>
       <th>And</th>
-      <td>age &gt; 21 &amp;&amp; age &lt; 42</td>
-      <td>age &gt; 21 AND age &lt; 42</td>
-      <td>age &gt; 21 &amp;&amp; age &lt; 42</td>
+      <td><code>age &gt; 21 &amp;&amp; age &lt; 42</code></td>
+      <td><code>age &gt; 21 AND age &lt; 42</code></td>
+      <td><code>age &gt; 21 &amp;&amp; age &lt; 42</code></td>
     </tr>
 
     <tr>
       <th rowspan="6">Comparison</th>
-      <td colspan="3">age &lt; 42</td>
+      <td colspan="3"><code>age &lt; 42</code></td>
     </tr>
     <tr>
-      <td colspan="3">age &lt;= 42</td>
+      <td colspan="3"><code>age &lt;= 42</code></td>
     </tr>
     <tr>
-      <td colspan="3">age &gt; 42</td>
+      <td colspan="3"><code>age &gt; 42</code></td>
     </tr>
     <tr>
-      <td colspan="3">age &gt;= 42</td>
+      <td colspan="3"><code>age &gt;= 42</code></td>
     </tr>
     <tr>
-      <td colspan="3">age == 42</td>
+      <td colspan="3"><code>age == 42</code></td>
     </tr>
     <tr>
-      <td colspan="3">age != 42</td>
+      <td colspan="3"><code>age != 42</code></td>
     </tr>
 
     <tr>
       <th>Not</th>
-      <td colspan="3">!(age &gt; 42)</td>
+      <td colspan="3"><code>!(age &gt; 42)</code></td>
     </tr>
 
 
     <tr>
       <th>Or</th>
-      <td>age &gt; 21 || age &lt; 42</td>
-      <td>age &gt; 21 OR age &lt; 42</td>
-      <td>age &gt; 21 || age &lt; 42</td>
+      <td><code>age &gt; 21 || age &lt; 42</code></td>
+      <td><code>age &gt; 21 OR age &lt; 42</code></td>
+      <td><code>age &gt; 21 || age &lt; 42</code></td>
     </tr>
 
     <tr>
       <th rowspan="2">Quantified</th>
       <td>N.A.</td>
-      <td>ALL age == 42</td>
-      <td>all(age == 42)</td>
+      <td><code>ALL age == 42</code></td>
+      <td><code>all(age == 42)</code></td>
     </tr>
 
     <tr>
       <td>N.A.</td>
-      <td>ANY age == 42</td>
-      <td>any(age == 42)</td>
+      <td><code>ANY age == 42</code></td>
+      <td><code>any(age == 42)</code></td>
     </tr>
 
 
