@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td colspan="2">N.A.</td>
-    <td><code>Block&lt;T&gt; { $0 == this &amp;&amp; $1 == bindings }</code></td>
+    <td><code>Block&lt;T&gt; {</code><br/><code>$0 == this &amp;&amp;</code><br/><code>$1 == bindings }</code></td>
   </tr>
   <tr>
     <td><code>true</code><br/><code>false</code></td>
@@ -43,7 +43,7 @@
 
   <tr>
     <th>Binary Index</th>
-    <td colspan="3"><code>age[1]<br/>age[&quot;one&quot;]</code></td>
+    <td colspan="3"><code>age[1]</code><br/><code>age[&quot;one&quot;]</code></td>
   </tr>
 
   <tr>
@@ -65,8 +65,8 @@
 
   <tr>
     <th>Binary Location to Number</th>
-    <td><code>age.distanceFromLocation(beauty)</code></td>
-    <td><code>distanceToLocation:</code><br/><code>fromLocation:(age, beauty)</code></td>
+    <td><code>age.distanceFromLocation</code><br/><code>(beauty)</code></td>
+    <td><code>distanceToLocation:</code><br/><code>fromLocation:</code><br/><code>(age, beauty)</code></td>
     <td><code>age - beauty</code></td>
   </tr>
 
