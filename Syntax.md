@@ -74,9 +74,9 @@
 
   <tr>
     <th>Binary Location to Number</th>
-    <td><code>age.distanceFromLocation</code><br/><code>(beauty)</code></td>
+    <td><code>age</code><br/><code>.distanceFromLocation</code><br/><code>(beauty)</code></td>
     <td><code>distanceToLocation:</code><br/><code>fromLocation:</code><br/><code>(age, beauty)</code></td>
-    <td><code>distance(age, beauty)</code></td>
+    <td><code>distance(age,</code><br/><code>beauty)</code></td>
   </tr>
 
   <tr>
@@ -131,7 +131,7 @@
       <th>Subquery</th>
       <td><code>age.filter{ $0 &gt; 42 }</code></td>
       <td><code>SUBQUERY(age,</code><br/><code>$x,</code><br/><code>$x &gt; 42)</code></td>
-      <td><code>subquery(age,</code><br/><code>iterator: x,</code><br/><code>predicate: x &gt; 42)</code></td>
+      <td><code>subquery(age,</code><br/><code>iterator: x,</code><br/><code>predicate:</code><br/><code>x &gt; 42)</code></td>
     </tr>
 
     <tr>
