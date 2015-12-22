@@ -280,6 +280,9 @@
       <td><code>ANY age == 42</code></td>
       <td><code>any(age == 42)</code></td>
     </tr>
-
-
   </table>
+
+Missing expressions:
+* Keypath-specified expressions: `$age.n` -- no compile-time support as of OS X 10.11 and iOS 9
+* `MATCHES`, `LIKE`, `BEGINSWITH`, `ENDWITH`, `IN`, `CONTAINS`, `BETWEEN` -- need to pick suitable operator or function
+* Predicate options: case insensitive, diacritic insensitive, normalised -- need to pick suitable implementation
