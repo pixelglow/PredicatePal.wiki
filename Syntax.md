@@ -231,8 +231,8 @@
     <tr>
       <th>And</th>
       <td><code>age &gt; 21</code><br/><code>&amp;&amp; age &lt; 42</code></td>
-      <td><code>age &gt; 21/code><br/><code>AND age &lt; 42</code></td>
-      <td><code>age &gt; 21/code><br/><code>&amp;&amp; age &lt; 42</code></td>
+      <td><code>age &gt; 21</code><br/><code>AND age &lt; 42</code></td>
+      <td><code>age &gt; 21</code><br/><code>&amp;&amp; age &lt; 42</code></td>
     </tr>
 
     <tr>
@@ -263,9 +263,9 @@
 
     <tr>
       <th>Or</th>
-      <td><code>age &gt; 21/code><br/><code>|| age &lt; 42</code></td>
-      <td><code>age &gt; 21/code><br/><code>OR age &lt; 42</code></td>
-      <td><code>age &gt; 21/code><br/><code>|| age &lt; 42</code></td>
+      <td><code>age &gt; 21</code><br/><code>|| age &lt; 42</code></td>
+      <td><code>age &gt; 21</code><br/><code>OR age &lt; 42</code></td>
+      <td><code>age &gt; 21</code><br/><code>|| age &lt; 42</code></td>
     </tr>
 
     <tr>
