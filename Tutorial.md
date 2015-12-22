@@ -35,6 +35,10 @@ More complicated expressions are also Swift generic structs, but with internal i
 
 See [[Syntax]] for an exhaustive list of our terms and expressions.
 
+### Build operator
+
+The *build operator* is the prefix operator *. This takes an expression and builds its corresponding `NSExpression` or `NSPredicate` as appropriate.
+
 ### Mixing and matching
 
 You can mix and match PredicatePal expressions with regular Swift expressions, allowing for a great deal of flexibility. For example:
