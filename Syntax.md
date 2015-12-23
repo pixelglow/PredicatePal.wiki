@@ -51,8 +51,11 @@
   </tr>
 
   <tr>
-    <th>Binary Index</th>
-    <td colspan="3"><code>age[1]</code><br/><code>age[&quot;one&quot;]</code></td>
+    <th rowspan="2">Binary Index</th>
+    <td colspan="3"><code>age[1]</code></td>
+  </tr>
+  <tr>
+    <td colspan="3"><code>age[&quot;one&quot;]</code></td>
   </tr>
 
   <tr>
